@@ -10,7 +10,7 @@
 
 **6 Mapa en tiempo real** con pub/sub (WebSockets/SSE) para alertas ≤1s (Usabilidad/Rendimiento).
 
-**7**Seguridad integral:** IAM, RBAC/ABAC, cifrado E2E, secretos gestionados, antifraude/anti-suplantación (Seguridad).
+**7 Seguridad integral:** IAM, RBAC/ABAC, cifrado E2E, secretos gestionados, antifraude/anti-suplantación (Seguridad).
 
 **8 Observabilidad y auditoría** “by design” (trazas distribuidas, SIEM, registros inmutables) (Observabilidad/Seguridad).
 
