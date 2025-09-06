@@ -1,1 +1,1 @@
-[Arquitectura_ABC - Contexto.pdf](https://github.com/user-attachments/files/22183816/Arquitectura_ABC.-.Contexto.pdf)
+<img width="1219" height="433" alt="image" src="https://github.com/user-attachments/assets/90c6ba2b-51bc-4f1e-a175-d6777e0959e9" />
