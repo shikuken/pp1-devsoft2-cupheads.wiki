@@ -1,6 +1,6 @@
 **Requerimientos Funcionales (RF)**
 
-**Gestión de ubicaciones: **CRUD de ubicaciones (casa, oficina, etc.) por usuario.
+**Gestión de ubicaciones:** CRUD de ubicaciones (casa, oficina, etc.) por usuario.
 
 **Gestión de dispositivos/sensores:** alta, baja, asociación a ubicaciones y tipificación (apertura, temperatura, humo/gas, CO₂, signos vitales, etc.).
 
