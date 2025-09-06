@@ -1,4 +1,4 @@
-Requerimientos No Funcionales (RNF)
+**Requerimientos No Funcionales (RNF):**
 
 Procesamiento de señal en central ≤2s desde recepción.
 
