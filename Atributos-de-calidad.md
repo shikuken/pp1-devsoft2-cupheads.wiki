@@ -10,7 +10,7 @@
 
 5. Debe permitir la incorporación de nuevas reglas de negocio sin afectar la operación. **Atributo de Calidad Derivado:** Mantenibilidad
 
-6. Integración con APIs externas y dispositivos heterogéneos. Atributo de Calidad Derivado:** Interoperabilidad
+6. Integración con APIs externas y dispositivos heterogéneos. **Atributo de Calidad Derivado:** Interoperabilidad
 
 7. Panel de control intuitivo para operadores y clientes. **Atributo de Calidad Derivado: **Facilidad de uso
 
