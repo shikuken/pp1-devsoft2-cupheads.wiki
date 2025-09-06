@@ -1,9 +1,4 @@
-**Objetivos de Negocio**
-
-Crecer de 2.500 a 30.000 clientes (≤12 meses).
-
-Abrir 10 países (≤3 años).
-
-Diferenciación por tecnología de punta (servicios avanzados y analítica).
-
-Tiempo de respuesta competitivos (latencias de 1–5s y 99,95% disponibilidad en la central).
+Descripción de la restricción	El sistema debe cumplir con regulaciones de protección de datos (ej. GDPR, Habeas Data).
+Usuario que expresa esta restricción	Área Legal y Cumplimiento.
+Justificación para esta restricción	Es obligatorio para operar en mercados regulados y evitar sanciones legales.
+Cómo considera que pueda afectar la arquitectura del sistema esta restricción	Requiere encriptación de datos en tránsito y en reposo, gestión de consentimientos, anonimización y trazabilidad.
