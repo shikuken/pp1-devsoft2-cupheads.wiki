@@ -4,7 +4,7 @@
 
 **3 Almacenamiento time-series + relacional** (eventos vs. dominio) con índices para consultas ≤2–3s (Rendimiento).
 
-**4 Topología HA/F**T** (multi-réplica, colas durables, particionado) para 99,95% (Disponibilidad).
+**4 Topología HA/FT** (multi-réplica, colas durables, particionado) para 99,95% (Disponibilidad).
 
 **5 Canal de notificaciones multicanal** con colas y reintentos (Disponibilidad/Rendimiento).
 
