@@ -28,7 +28,7 @@
 
 **Cómo considera que pueda afectar la arquitectura del sistema esta restricción:** Limita la elección de tecnologías pero facilita la mantenibilidad y reduce curva de aprendizaje.
 
-Restricción de Tecnología 2
+**Restricción de Tecnología 2**
 
 **Descripción de la restricción**: El sistema debe desplegarse en infraestructura cloud con soporte de contenedores (Docker/Kubernetes).
 
