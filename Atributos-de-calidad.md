@@ -12,7 +12,7 @@
 
 6. Integración con APIs externas y dispositivos heterogéneos. **Atributo de Calidad Derivado:** Interoperabilidad
 
-7. Panel de control intuitivo para operadores y clientes. **Atributo de Calidad Derivado: **Facilidad de uso
+7. Panel de control intuitivo para operadores y clientes. **Atributo de Calidad Derivado:** Facilidad de uso
 
 8. Cumplimiento de normas regulatorias (GDPR, Habeas Data). **Atributo de Calidad Derivado:** Seguridad.
 
